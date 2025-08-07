@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Model files (large files handled via Git LFS)
+save_model_location/*
+!save_model_location/.gitkeep
+
+# Output audio files
+OUTPUT/*
+!OUTPUT/.gitkeep
+
+# Virtual environments
+venv/
+.env
