@@ -21,7 +21,7 @@ async def transcribe_endpoint(file: UploadFile = File(...)):
     except Exception as e:
         raise HTTPException(status_code=500, detail=f"ASR failed: {e}")
     finally:
-        # ফাইল মুছে দিন
+        
         if os.path.exists(tmp_path):
             os.remove(tmp_path)
 
